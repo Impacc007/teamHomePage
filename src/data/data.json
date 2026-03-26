@@ -1,0 +1,67 @@
+[
+  {
+    "id": "hero-page",
+    "slogan": "We're A&I Forum Team",
+    "description": "A team with",
+    "subDescription": ["Accountability", "Professionalism", "Passion"],
+    "className": "flex",
+    "layout": "col",
+    "img": "src/assets/team_working.jpg"
+  },
+  {
+    "id": "accountability-1",
+    "slogan": "Ownership in Every Solution",
+    "description": "We don't just solve problems, we own the results. Every accepted and Thank you is the proof",
+    "className": "flex",
+    "layout": "col-2",
+    "img": "src/assets/jack_accepted.jpg"
+  },
+  {
+    "id": "accountability-2",
+    "slogan": "Trusted partner",
+    "description": "Aligning with your product standards and core values",
+    "className": "flex",
+    "layout": "col",
+    "img": "src/assets/maui_document.jpg"
+  },
+  {
+    "id": "professionalism-1",
+    "slogan": "Expertise level",
+    "description": "Every member is a master of their product. We want to deliver a solution that more than customer expected ...",
+    "className": "flex",
+    "layout": "col",
+    "img": "src/assets/jack_accepted.jpg"
+  },
+  {
+    "id": "professionalism-2",
+    "slogan": "Everywhere",
+    "description": "... all across the platform",
+    "className": "flex",
+    "layout": "col",
+    "img": "src/assets/jack_accepted.jpg"
+  },
+  {
+    "id": "passion-1",
+    "slogan": "Driven by Challenges",
+    "description": "Always say possible, the challenge make us stronger",
+    "className": "flex",
+    "layout": "col",
+    "img": "src/assets/jack_accepted.jpg"
+  },
+  {
+    "id": "passion-2",
+    "slogan": "Passion in heart",
+    "description": "We use it as a motivation to make ourself better everyday",
+    "className": "flex",
+    "layout": "col",
+    "img": "src/assets/jack_accepted.jpg"
+  },
+  {
+    "id": "ending",
+    "slogan": "That's it. That's A&I Forum Team",
+    "description": "",
+    "className": "flex",
+    "layout": "col",
+    "img": "src/assets/jack_accepted.jpg"
+  }
+]

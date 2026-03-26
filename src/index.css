@@ -1,0 +1,130 @@
+/* COLOR PALETTE
+Blue
+Dark blue: #61889E
+Light blue: #BEE1DC
+
+Dark purple: #B197FC
+Light purple: #D0BFFF
+
+Dark background: #1D1D20
+Dark light: #0078D4
+
+White: #f5f5f5
+Orange: #E8590C
+*/
+
+/* TEXT HIERARCHY
+
+h1: 32px Bold 700
+h2: 24px Semi-Bold 600
+h3: 18px Medium 500
+body: 16px Regular
+
+*/
+
+html {
+  font-size: 62.5%;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #1d1d20;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  color: #f5f5f5;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 120rem;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  gap: 1rem;
+}
+
+#header {
+  padding: 3rem 0;
+}
+
+#navigator {
+  padding: 3rem;
+}
+
+ul {
+  list-style-type: none;
+}
+
+/*TEXT HIERARCHY*/
+.slogan {
+  font-size: 3.2rem;
+  font-weight: 700;
+  padding: 3rem 0;
+}
+
+.description {
+  font-size: 2.4rem;
+  font-weight: 600;
+  padding: 3rem;
+
+  display: none;
+}
+
+.blue {
+  background: linear-gradient(to right, #bee1dc, #61889e);
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+.purple {
+  background: linear-gradient(to right, #d0bfff, #b197fc);
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+.orange {
+  color: #e8590c;
+}
+
+/* LAYOUT */
+#main {
+  display: flex;
+  flex-direction: column;
+}
+
+#imgContent {
+  display: flex;
+  justify-content: space-between;
+}
+
+.subDescription {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+}
+
+.subDescription li {
+  display: block;
+  width: 80%;
+  font-size: 2.4rem;
+}
+
+.imgContainer {
+  flex: 2;
+}
+
+#imgContent img {
+  width: 100%;
+  border-radius: 1.2rem;
+}
